@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Metas principales obligatorios y de posicionamiento SEO -->
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aether Studio - Arquitectura tecnológica y hardware minimalista de próxima generación. Boilerplate web responsive basado en Flexbox." />
+  <meta name="keywords" content="tecnología, diseño industrial, audio espacial, hardware minimalista, arquitectura web, flexbox" />
+  <meta name="author" content="Aether Studio Design Team" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#F5F5F7" />
+
+  <!-- Open Graph para compartir en redes sociales -->
+  <meta property="og:title" content="Aether Studio | Ingeniería y Diseño Minimalista" />
+  <meta property="og:description" content="Descubre la nueva generación de dispositivos acústicos y estaciones de trabajo minimalistas." />
+  <meta property="og:type" content="website" />
+
+  <title>Aether Studio | Ingeniería y Diseño Minimalista</title>
+
+  <!-- Librería externa de normalización de navegadores: Normalize.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Material Symbols Outlined (Google Material Design Icons) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0" />
+
+  <!-- Font Awesome 6 Free (Para iconos de redes sociales y UI) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Hoja de estilos propia (Ruta relativa lista para GitHub Pages) -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       CAPA 1: HEADER SEMÁNTICO + MENÚ CSS3 INTERACTIVO (TIPO CSS3-MENU-GENERATOR)
+       ===================================================================== -->
+  <header class="site-header" id="inicio">
+    <div class="container-fluid-wide header-flex">
+      
+      <!-- Marca / Identidad -->
+      <a href="#inicio" class="brand-logo" aria-label="Inicio de Aether Studio">
+        <span class="material-symbols-outlined icon-brand" aria-hidden="true">deployed_code</span>
+        <span class="brand-text">AETHER</span>
+      </a>
+
+      <!-- Menú de navegación principal interactivo basado en CSS3 puro -->
+      <nav class="css3-menu-nav" aria-label="Menú principal">
+        <ul class="css3-menu">
+          <li class="menu-item">
+            <a href="#inicio" class="menu-link active">
+              <span class="material-symbols-outlined" aria-hidden="true">home</span>
+              <span>Inicio</span>
+            </a>
+          </li>
+
+          <li class="menu-item has-submenu">
+            <a href="#productos" class="menu-link">
+              <span class="material-symbols-outlined" aria-hidden="true">devices</span>
+              <span>Productos</span>
+              <span class="material-symbols-outlined arrow-icon" aria-hidden="true">expand_more</span>
+            </a>
+            <!-- Submenú desplegable CSS3 -->
+            <ul class="css3-submenu">
+              <li>
+                <a href="#producto-studio">
+                  <span class="material-symbols-outlined" aria-hidden="true">desktop_mac</span>
+                  <div>
+                    <strong>Aether Studio Display</strong>
+                    <small>Panel 6K Nano-Texture</small>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#producto-acoustics">
+                  <span class="material-symbols-outlined" aria-hidden="true">headphones</span>
+                  <div>
+                    <strong>Aether Pods Max</strong>
+                    <small>Audio espacial sin pérdida</small>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#producto-core">
+                  <span class="material-symbols-outlined" aria-hidden="true">memory</span>
+                  <div>
+                    <strong>Aether Core M4</strong>
+                    <small>Arquitectura neuronal silenciosa</small>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="menu-item has-submenu">
+            <a href="#ecosistema" class="menu-link">
+              <span class="material-symbols-outlined" aria-hidden="true">hub</span>
+              <span>Ecosistema</span>
+              <span class="material-symbols-outlined arrow-icon" aria-hidden="true">expand_more</span>
+            </a>
+            <ul class="css3-submenu">
+              <li>
+                <a href="#especificaciones">
+                  <span class="material-symbols-outlined" aria-hidden="true">tune</span>
+                  <div>
+                    <strong>Especificaciones Técnicas</strong>
+                    <small>Comparativa de rendimiento</small>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#sostenibilidad">
+                  <span class="material-symbols-outlined" aria-hidden="true">eco</span>
+                  <div>
+                    <strong>Aluminio 100% Reciclado</strong>
+                    <small>Huella de carbono neutra</small>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="menu-item">
+            <a href="#soporte" class="menu-link">
+              <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+              <span>Soporte</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Acciones de cabecera -->
+      <div class="header-actions">
+        <a href="#productos" class="btn-pill btn-pill-primary">Reservar ahora</a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       CAPA 2: MAIN SEMÁNTICO CON ANCHO VARIABLE (1000px - 2000px) ESTILO APPLE
+       ===================================================================== -->
+  <main class="site-main">
+
+    <!-- SECCIÓN 1: HERO BANNER DE ANCHO COMPLETO -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="container-fluid-wide hero-flex">
+        <div class="hero-content">
+          <span class="eyebrow-tag">NUEVA GENERACIÓN · SERIE 2026</span>
+          <h1 id="hero-title" class="hero-title">Precisión esculpida en aluminio y luz.</h1>
+          <p class="hero-subtitle">
+            Diseñado para creadores que exigen silencio absoluto, fidelidad cromática de referencia y una integración invisible entre hardware y software.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#productos" class="btn-pill btn-pill-primary btn-lg">
+              <span>Descubrir la gama</span>
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="#especificaciones" class="btn-pill btn-pill-secondary btn-lg">
+              <span>Ver arquitectura</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1400&q=85"
+            alt="Estación de trabajo minimalista Aether Studio sobre escritorio de aluminio anodizado"
+            class="hero-image"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: SHOWCASE DESTACADO TIPO APPLE (BLOQUE OSCURO CONTRASTADO) -->
+    <section class="dark-showcase-section" id="especificaciones" aria-labelledby="showcase-title">
+      <div class="container-fluid-wide dark-showcase-flex">
+        <div class="showcase-text">
+          <span class="eyebrow-tag tag-dark">INGENIERÍA TÉRMICA</span>
+          <h2 id="showcase-title">Potencia extrema. Cero decibelios.</h2>
+          <p>
+            Nuestro chasis unibody disipa el calor de forma pasiva mediante microcanales internos mecanizados con precisión láser. Trabaja en proyectos 3D o edición 8K sin escuchar ni un susurro.
+          </p>
+          <div class="metrics-row">
+            <div class="metric-box">
+              <span class="metric-number">6K</span>
+              <span class="metric-label">Resolución Retina XDR</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-number">0 dB</span>
+              <span class="metric-label">Operación silenciosa</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-number">100%</span>
+              <span class="metric-label">Aluminio reciclado</span>
+            </div>
+          </div>
+        </div>
+        <div class="showcase-visual">
+          <img
+            src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=85"
+            alt="Detalle del monitor de alta precisión mostrando interfaz gráfica minimalista"
+            class="showcase-image"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: CONTENIDO PRINCIPAL + ASIDE SEMÁNTICO (ARTÍCULOS REPETIDOS EN FLEXBOX) -->
+    <section class="catalog-layout-section" id="productos" aria-labelledby="catalog-title">
+      <div class="container-fluid-wide">
+        
+        <div class="section-heading">
+          <span class="eyebrow-tag">COLECCIÓN HARDWARE</span>
+          <h2 id="catalog-title">Diseñados para trabajar en armonía</h2>
+          <p>Cada dispositivo ha sido concebido bajo los mismos principios de simplicidad geométrica y durabilidad.</p>
+        </div>
+
+        <!-- Contenedor Flexbox de 2 columnas principales: Lista de Artículos + Aside informativo -->
+        <div class="content-with-aside-flex">
+          
+          <!-- COLUMNA PRINCIPAL: ESTRUCTURA DE ARTÍCULOS REPETIDOS -->
+          <div class="articles-grid-flex">
+            
+            <!-- Artículo 1 -->
+            <article class="product-article-card" id="producto-studio">
+              <div class="article-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=900&q=80"
+                  alt="Ordenador portátil ultraligero Aether Book Pro abierto en ángulo lateral"
+                  class="article-img"
+                />
+              </div>
+              <div class="article-body">
+                <div class="article-meta">
+                  <span class="category-chip">Portátiles</span>
+                  <span class="price-tag">Desde 1.899 €</span>
+                </div>
+                <h3>Aether Book Pro 16"</h3>
+                <p>
+                  Pantalla Liquid XDR con 1.600 nits de brillo sostenido, teclado retroiluminado de recorrido táctil y autonomía de hasta 22 horas de uso continuo.
+                </p>
+                <a href="#soporte" class="article-link">
+                  <span>Explorar especificaciones</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Artículo 2 -->
+            <article class="product-article-card" id="producto-acoustics">
+              <div class="article-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80"
+                  alt="Auriculares inalámbricos minimalistas Aether Pods Max con acabado mate"
+                  class="article-img"
+                />
+              </div>
+              <div class="article-body">
+                <div class="article-meta">
+                  <span class="category-chip">Acústica</span>
+                  <span class="price-tag">Desde 549 €</span>
+                </div>
+                <h3>Aether Pods Max</h3>
+                <p>
+                  Transductores dinámicos diseñados a medida con cancelación activa de ruido adaptativa y seguimiento dinámico de la cabeza para audio espacial envolvente.
+                </p>
+                <a href="#soporte" class="article-link">
+                  <span>Explorar especificaciones</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Artículo 3 -->
+            <article class="product-article-card" id="producto-core">
+              <div class="article-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80"
+                  alt="Módulo de procesamiento compacto Aether Core M4 y arquitectura interna"
+                  class="article-img"
+                />
+              </div>
+              <div class="article-body">
+                <div class="article-meta">
+                  <span class="category-chip">Escritorio</span>
+                  <span class="price-tag">Desde 1.299 €</span>
+                </div>
+                <h3>Aether Core M4</h3>
+                <p>
+                  Una estación de trabajo completa en un bloque compacto de aluminio mecanizado con conectividad Thunderbolt 5 y soporte para hasta cuatro monitores 6K.
+                </p>
+                <a href="#soporte" class="article-link">
+                  <span>Explorar especificaciones</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Artículo 4 -->
+            <article class="product-article-card" id="sostenibilidad">
+              <div class="article-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+                  alt="Reloj inteligente minimalista Aether Watch Ultra con caja de titanio"
+                  class="article-img"
+                />
+              </div>
+              <div class="article-body">
+                <div class="article-meta">
+                  <span class="category-chip">Wearables</span>
+                  <span class="price-tag">Desde 449 €</span>
+                </div>
+                <h3>Aether Watch Series X</h3>
+                <p>
+                  Caja de titanio aeroespacial con cristal de zafiro, sensores biométricos de grado clínico y sincronización instantánea con todo el ecosistema Aether.
+                </p>
+                <a href="#soporte" class="article-link">
+                  <span>Explorar especificaciones</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+                </a>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- ASIDE SEMÁNTICO LATERAL -->
+          <aside class="editorial-aside" aria-label="Notas de ingeniería y novedades">
+            <div class="aside-card">
+              <div class="aside-header">
+                <span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span>
+                <h3>Notas de Diseño</h3>
+              </div>
+              <p class="aside-intro">
+                Cada detalle responde a una función. Eliminamos tornillos visibles, juntas innecesarias y plásticos de un solo uso.
+              </p>
+
+              <ul class="aside-list">
+                <li>
+                  <span class="material-symbols-outlined" aria-hidden="true">verified</span>
+                  <div>
+                    <strong>Garantía Aether Care+</strong>
+                    <span>Cobertura integral de 3 años y sustitución exprés en 24h.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="material-symbols-outlined" aria-hidden="true">recycling</span>
+                  <div>
+                    <strong>Programa Renueva</strong>
+                    <span>Entrega tu equipo anterior y obtén crédito directo al instante.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="material-symbols-outlined" aria-hidden="true">local_shipping</span>
+                  <div>
+                    <strong>Envío neutro en carbono</strong>
+                    <span>Entrega gratuita en 24-48 horas en toda la península.</span>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="aside-highlight-box">
+                <span class="aside-badge">EDICIÓN LIMITADA</span>
+                <h4>Acabado Titanio Natural</h4>
+                <p>Disponible bajo reserva para pedidos realizados durante este mes.</p>
+                <a href="#soporte" class="btn-pill btn-pill-primary btn-full">Solicitar asesoramiento</a>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       ELEMENTO FIJO EN LA ESQUINA INFERIOR DERECHA (USO DE POSITION: FIXED)
+       ===================================================================== -->
+  <div class="fixed-corner-widget" id="soporte">
+    <a href="#inicio" class="fixed-action-btn" aria-label="Asistente rápido y volver arriba" title="Asistente Aether / Subir">
+      <span class="material-symbols-outlined" aria-hidden="true">chat_bubble</span>
+      <span class="fixed-btn-label">Asistente</span>
+    </a>
+  </div>
+
+  <!-- =====================================================================
+       CAPA 3: FOOTER SEMÁNTICO CON ICONOS DE REDES SOCIALES
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container-fluid-wide">
+      
+      <div class="footer-top-flex">
+        <div class="footer-brand-col">
+          <a href="#inicio" class="brand-logo">
+            <span class="material-symbols-outlined icon-brand" aria-hidden="true">deployed_code</span>
+            <span class="brand-text">AETHER</span>
+          </a>
+          <p class="footer-tagline">
+            Arquitectura de hardware y software minimalista inspirada en la claridad funcional.
+          </p>
+        </div>
+
+        <div class="footer-links-flex">
+          <div class="footer-col">
+            <h4>Productos</h4>
+            <ul>
+              <li><a href="#producto-studio">Aether Book Pro</a></li>
+              <li><a href="#producto-acoustics">Aether Pods Max</a></li>
+              <li><a href="#producto-core">Aether Core M4</a></li>
+              <li><a href="#sostenibilidad">Aether Watch</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Compañía</h4>
+            <ul>
+              <li><a href="#especificaciones">Ingeniería</a></li>
+              <li><a href="#sostenibilidad">Sostenibilidad</a></li>
+              <li><a href="#soporte">Soporte técnico</a></li>
+              <li><a href="#inicio">Privacidad y RGPD</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-flex">
+        <p class="copyright-text">
+          &copy; 2026 Aether Studio Inc. Todos los derechos reservados. Boilerplate HTML5 + CSS3 Flexbox.
+        </p>
+
+        <!-- Iconos de redes sociales con Font Awesome -->
+        <ul class="social-icons-flex" aria-label="Redes sociales oficiales">
+          <li>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+              <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
